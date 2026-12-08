@@ -1,0 +1,16 @@
+F:\cSharp\Projects\OopS1\OopS1\bin\Debug\net10.0\OopS1.exe
+F:\cSharp\Projects\OopS1\OopS1\bin\Debug\net10.0\OopS1.deps.json
+F:\cSharp\Projects\OopS1\OopS1\bin\Debug\net10.0\OopS1.runtimeconfig.json
+F:\cSharp\Projects\OopS1\OopS1\bin\Debug\net10.0\OopS1.runtimeconfig.dev.json
+F:\cSharp\Projects\OopS1\OopS1\bin\Debug\net10.0\OopS1.dll
+F:\cSharp\Projects\OopS1\OopS1\bin\Debug\net10.0\OopS1.pdb
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\OopS1.GeneratedMSBuildEditorConfig.editorconfig
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\OopS1.AssemblyInfoInputs.cache
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\OopS1.AssemblyInfo.cs
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\OopS1.csproj.CoreCompileInputs.cache
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\OopS1.dll
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\refint\OopS1.dll
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\OopS1.pdb
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\OopS1.genruntimeconfig.cache
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\ref\OopS1.dll
+F:\cSharp\Projects\OopS1\OopS1\obj\Debug\net10.0\OopS1.csproj.Up2Date
